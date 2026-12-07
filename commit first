@@ -1,8 +1,8 @@
 
 {
-  "adss": {
+  "ads": {
     "provider": "admob",
-    "master_enabled": true,
+    "master_enabled": false,
     "test_mode": true,
 
     "banner": {
