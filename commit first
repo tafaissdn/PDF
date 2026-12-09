@@ -2,19 +2,19 @@
 {
   "ads": {
     "provider": "admob",
-    "master_enabled": false,
+    "master_enabled": true,
     "test_mode": true,
 
     "banner": {
       "enabled": true,
-      "unit_id": "YOUR_BANNER_AD_UNIT_ID",
+      "unit_id": "ca-app-pub-6612861075827373/5649068994",
       "placement": "home_bottom",
       "refresh_interval_seconds": 60
     },
 
     "interstitial": {
       "enabled": true,
-      "unit_id": "YOUR_INTERSTITIAL_AD_UNIT_ID",
+      "unit_id": "ca-app-pub-6612861075827373/1821504629",
       "show_after_actions": [
         "image_to_pdf",
         "merge_pdf",
@@ -28,7 +28,7 @@
 
     "native": {
       "enabled": true,
-      "unit_id": "YOUR_NATIVE_AD_UNIT_ID",
+      "unit_id": "ca-app-pub-6612861075827373/8351631255",
       "placements": [
         "home_recent_files",
         "files_list"
@@ -38,7 +38,7 @@
 
     "rewarded": {
       "enabled": true,
-      "unit_id": "YOUR_REWARDED_AD_UNIT_ID",
+      "unit_id": "ca-app-pub-6612861075827373/6325797124",
       "rewards": {
         "remove_watermark": true,
         "extra_compression": true,
