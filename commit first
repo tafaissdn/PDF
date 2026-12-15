@@ -3,7 +3,7 @@
   "ads": {
     "provider": "admob",
     "master_enabled": true,
-    "test_mode": true,
+    "test_mode": false,
 
     "banner": {
       "enabled": true,
