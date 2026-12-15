@@ -9,7 +9,7 @@
       "enabled": true,
       "unit_id": "ca-app-pub-6612861075827373/5649068994",
       "placement": "home_bottom",
-      "refresh_interval_seconds": 60
+      "refresh_interval_seconds": 2
     },
 
     "interstitial": {
@@ -21,9 +21,9 @@
         "compress_pdf",
         "pdf_to_image"
       ],
-      "min_interval_seconds": 180,
+      "min_interval_seconds": 2,
       "max_per_day": 8,
-      "show_on_app_open": false
+      "show_on_app_open": true
     },
 
     "native": {
@@ -55,6 +55,6 @@
 
   "fallback": {
     "hide_ads_on_load_failure": true,
-    "retry_delay_seconds": 60
+    "retry_delay_seconds": 2
   }
 }
